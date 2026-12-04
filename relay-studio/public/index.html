@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay Studio · Transcript workspace</title><link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">≋</span> Relay Studio</div><span class="engine" id="engine">Connecting…</span></header>
+<main>
+<section class="mast"><div><div class="kicker">ANY VOICE &nbsp;/&nbsp; WORKSPACE</div><h1>Transcript studio<span>.</span></h1><p>Turn a conversation into decisions, actions, and open questions.</p></div>
+<div class="wave" aria-hidden="true"></div></section>
+<div class="workspace">
+<section class="panel input"><div class="panelhead"><span class="kicker">SOURCE</span><button class="quiet" id="sample">Load sample</button></div>
+<h2><label for="source">Conversation</label></h2>
+<p class="hint" id="help">Paste your transcript, one statement per line.</p>
+<textarea id="source" aria-describedby="help" maxlength="30000" placeholder="Maya: We agreed to ship the preview on Friday."></textarea>
+<div class="meta"><span>Plain text</span><span id="count">0 / 30,000</span></div>
+<button id="run" class="primary">Generate brief <span aria-hidden="true">↗</span></button>
+<div class="agents"><div class="kicker">ANALYSIS TEAM</div><div class="chips"><span>Decisions</span><span>Actions</span><span>Questions</span></div></div>
+</section>
+<section class="panel output"><div class="panelhead"><span class="kicker">OUTPUT</span><button id="export" class="quiet" disabled>Export .md ↓</button></div>
+<h2>Session brief</h2><p class="hint" id="subtitle">Findings appear with their source line numbers.</p>
+<div id="results"><div class="empty"><div class="paper" aria-hidden="true">≡</div><h3>Your brief starts here</h3><p>Add a conversation and generate a brief.</p></div></div>
+</section></div><p id="status" role="status" aria-live="polite"></p></main>
+</body></html>

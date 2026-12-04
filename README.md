@@ -1,5 +1,7 @@
 # Any Voice
 
+This fork includes [Relay Studio](relay-studio/README.md), a multi-agent transcript workspace for extracting decisions, action items, and open questions with source references.
+
 <p align="center"><strong>Hear it. Remember it. Do something with it.</strong></p>
 
 <p align="center"><strong>Your language. Your phone. A companion that remembers.</strong><br>Built for Build with Agora · Bengaluru · KNOTiC</p>

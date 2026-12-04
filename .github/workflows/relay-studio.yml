@@ -1,0 +1,19 @@
+name: Relay Studio
+on:
+  push:
+    paths: ['relay-studio/**', '.github/workflows/relay-studio.yml']
+  pull_request:
+    paths: ['relay-studio/**', '.github/workflows/relay-studio.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+        working-directory: relay-studio
+      - run: docker build -t relay-studio ./relay-studio
